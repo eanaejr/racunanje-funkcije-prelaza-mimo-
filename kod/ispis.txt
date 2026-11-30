@@ -1,0 +1,31 @@
+Matlab 26.2.0.3433840 (R2026b) Update 1, MACA64
+
+CDplayer  n= 120 m=2 p=2 r= 243
+vrijeme: bode 0.0397 s, moj_bode 0.0330 s, freqresp 0.0072 s, moj_freqresp 0.0158 s, izravno 0.0594 s
+rel. razlika: moj-freqresp 1.5e-12, moj-izravno 1.5e-12, freqresp-izravno 5.6e-17, |G| moj-bode 1.5e-12, faza 2.0e-07 st.
+iss       n= 270 m=3 p=3 r= 561
+vrijeme: bode 0.4604 s, moj_bode 0.2642 s, freqresp 0.0530 s, moj_freqresp 0.1644 s, izravno 1.4418 s
+rel. razlika: moj-freqresp 2.7e-11, moj-izravno 2.7e-11, freqresp-izravno 1.4e-14, |G| moj-bode 2.7e-12, faza 2.8e-06 st.
+beam      n= 348 m=1 p=1 r= 168
+vrijeme: bode 0.1684 s, moj_bode 0.0520 s, freqresp 0.0776 s, moj_freqresp 0.0329 s, izravno 0.8956 s
+rel. razlika: moj-freqresp 4.3e-11, moj-izravno 3.4e-10, freqresp-izravno 3.8e-10, |G| moj-bode 1.2e-11, faza 9.3e-09 st.
+
+SISO, r = n frekvencija:
+n =  100: izravno    0.018 s, freqresp   0.004 s, moj_freqresp   0.004 s, bode   0.014 s, moj_bode   0.007 s
+n =  200: izravno    0.109 s, freqresp   0.014 s, moj_freqresp   0.014 s, bode   0.042 s, moj_bode   0.016 s
+n =  300: izravno    0.872 s, freqresp   0.049 s, moj_freqresp   0.039 s, bode   0.123 s, moj_bode   0.044 s
+n =  400: izravno    3.046 s, freqresp   0.125 s, moj_freqresp   0.080 s, bode   0.240 s, moj_bode   0.084 s
+n =  500: izravno    5.823 s, freqresp   0.200 s, moj_freqresp   0.141 s, bode   0.426 s, moj_bode   0.151 s
+n =  600: izravno    7.472 s, freqresp   0.301 s, moj_freqresp   0.234 s, bode   0.726 s, moj_bode   0.247 s
+n =  700: izravno      NaN s, freqresp   0.436 s, moj_freqresp   0.365 s, bode   1.024 s, moj_bode   0.378 s
+n =  800: izravno      NaN s, freqresp   0.998 s, moj_freqresp   0.540 s, bode   1.381 s, moj_bode   0.559 s
+n =  900: izravno      NaN s, freqresp   0.829 s, moj_freqresp   0.770 s, bode   1.880 s, moj_bode   0.795 s
+n = 1000: izravno      NaN s, freqresp   1.132 s, moj_freqresp   1.113 s, bode   2.544 s, moj_bode   1.132 s
+
+MIMO, n = r = 400:
+m = p = 1: freqresp   0.124 s, moj_freqresp   0.081 s, bode   0.242 s, moj_bode   0.085 s
+m = p = 2: freqresp   0.127 s, moj_freqresp   0.166 s, bode   0.682 s, moj_bode   0.173 s
+m = p = 4: freqresp   0.125 s, moj_freqresp   0.335 s, bode   2.488 s, moj_bode   0.344 s
+m = p = 8: freqresp   0.130 s, moj_freqresp   0.717 s, bode   9.729 s, moj_bode   0.736 s
+
+Spremljeno u rezultati.mat
